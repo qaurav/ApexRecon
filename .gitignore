@@ -1,0 +1,17 @@
+# Secrets and local environment config
+.env
+*.env
+!.env.example
+!apexrecon.env.example
+.envrc
+
+# Python and virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local databases and OS files
+*.db
+.DS_Store
